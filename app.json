@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "clima-facil-locacoes",
-    "slug": "snack-44af5de0-77a5-4fd6-ac8d-56a53142cd86",
+    "slug": "clima-facil-locacoes",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -15,7 +15,8 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.climafacil.locacoes"
     },
     "web": {
       "favicon": "./assets/favicon.png"
